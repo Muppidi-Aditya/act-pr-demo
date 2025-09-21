@@ -1,5 +1,7 @@
 import math,os,random,time
 
+print("hello")
+
 def calc(x,y,z):
  a=x+y*z
  b=(x*y)/z
@@ -36,3 +38,4 @@ def main():
  print(math.sqrt(16))
  
 main()
+
