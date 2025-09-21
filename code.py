@@ -1,6 +1,7 @@
 import math,os,random,time
 
 print("hello, world")
+print("aditya")
 
 def calc(x,y,z):
  a=x+y*z
