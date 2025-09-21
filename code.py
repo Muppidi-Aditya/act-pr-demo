@@ -1,6 +1,6 @@
 import math,os,random,time
 
-print("hello")
+print("hello, world")
 
 def calc(x,y,z):
  a=x+y*z
